@@ -8,10 +8,13 @@
 
 ### Git setup (one time only):
 1. Clone the repo:
+
 `git clone git@github.com:ZYinMD/scientific-baby-name-picker.git`
 2. Enter the repo:
+
 `cd scientific-baby-name-picker`
 4. Create the development branch off of remote development branch:
+
 `git checkout -b development origin/development`
 
 ### Step-by-step Git workflow:
