@@ -1,5 +1,3 @@
-# Git Instructions
-
 ## This is a guide for team members
 
 ### Principles:
