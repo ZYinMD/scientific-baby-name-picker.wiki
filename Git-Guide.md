@@ -15,7 +15,7 @@
 
   `cd scientific-baby-name-picker`
 
-4. Create the development branch off of remote development branch:
+3. Create the development branch off of remote development branch:
 
   `git checkout -b development origin/development`
 
