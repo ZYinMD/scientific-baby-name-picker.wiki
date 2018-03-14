@@ -8,15 +8,15 @@
 3. The master branch is pipelined to Heroku.
 
 ### Initial Setup:
-1. Clone the repo:
+1.  Clone the repo:
    ```
    git clone git@github.com:ZYinMD/scientific-baby-name-picker.git
    ```
-2. Enter the repo:
+2.  Enter the repo:
    ```
    cd scientific-baby-name-picker
    ```
-3. You'll see the default branch is shown as "development".
+3.  You'll see the default branch is shown as "development".
 
 ### Step-by-step workflow:
 1.  Find an issue you want to work on, assign the issue to yourself.
