@@ -50,11 +50,6 @@
    ```
    git push
    ```
-9.  Go to Github and create a pull request of
-   ```
-development <= my-feature-branch-name
-   ```
-(If you keep pushing new commits after the PR was submitted, the PR will update. But the idea is to not do it)
-
+9.  Go to Github and create a pull request of`development <= my-feature-branch-name`(If you keep pushing new commits after the PR was submitted, the PR will update. But the idea is to not do it)
 11.  On the right hand side of the PR, pick Zhi as the reviewer.
 12.  Repeat.
