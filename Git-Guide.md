@@ -23,15 +23,16 @@
 1.  Find an issue you want to work on, assign the issue to yourself.
 2.  Go to terminal, update your local development branch.
 
-    `git checkout development`
-    
-    `git pull`
-    
+   `git checkout development`
+
+   `git pull`
+
 3.  BEFORE ANY CODING, create and switch to a working branch:
 
    `git checkout -b my-feature-branch-name`
 
     Do not use spaces or apostrophes in your branch name.
+
 4.  Start coding.
 5.  From time to time, update your local development branch. It’s a good habit to do it often.
 
@@ -52,6 +53,6 @@ If it's not the first time:
 
    `git push`
 
-9.  Go to Github and create a pull request of `development <= my-feature-branch-name`.  (If you keep pushing new commits after the PR was submitted, the PR will update. But the idea is to not do it) 
+9.  Go to Github and create a pull request of `development <= my-feature-branch-name`.  (If you keep pushing new commits after the PR was submitted, the PR will update. But the idea is to not do it)
 11. On the right hand side of the PR, pick Zhi as the reviewer.
 12. Repeat.
