@@ -20,7 +20,7 @@
 
 ### Step-by-step workflow:
 1.  Find an issue you want to work on, assign the issue to yourself.
-2.  Go to terminal, update your local development branch.
+2.  Go to terminal, update your local development branch:
    ```
    git checkout development
    git pull
